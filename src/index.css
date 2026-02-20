@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg-from: #ede7f6;
+  --color-bg-to: #fdf6ec;
+  --color-bubble-ai: #c9b8e8;
+  --color-bubble-user: #fdf6ec;
+  --color-accent: #e8a0a0;
+  --color-text: #2d2d2d;
+  --color-muted: #9b8ea8;
+  --font-heading: "Georgia", "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
+    sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #ede7f6 0%, #fdf6ec 100%);
+  font-family: var(--font-body);
+  color: var(--color-text);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}

@@ -1,0 +1,38 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE7F6"/>
+      <stop offset="100%" stop-color="#FDE8D8"/>
+    </linearGradient>
+    <filter id="pillShadow" x="-20%" y="-50%" width="140%" height="200%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.08)"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <g text-anchor="middle" fill="#2D2D2D">
+    <text x="640" y="180" font-size="80" font-family="Georgia, serif">🌿</text>
+    <text x="640" y="280" font-size="72" font-family="Georgia, serif" font-weight="bold" letter-spacing="-1">Sanctuary</text>
+    <text x="640" y="320" font-size="24" font-family="Georgia, serif" fill="#9B8EA8">
+      A private, local-first AI therapy companion
+    </text>
+  </g>
+
+  <rect x="580" y="350" width="120" height="2" fill="#C9B8E8"/>
+
+  <g font-family="Georgia, serif" font-size="16" fill="#2D2D2D" text-anchor="middle" filter="url(#pillShadow)">
+    <rect x="390" y="380" width="160" height="44" rx="20" fill="rgba(255,255,255,0.7)"/>
+    <text x="470" y="408">🔒 100% Local</text>
+
+    <rect x="570" y="380" width="160" height="44" rx="20" fill="rgba(255,255,255,0.7)"/>
+    <text x="650" y="408">🎙️ Voice + Text</text>
+
+    <rect x="750" y="380" width="160" height="44" rx="20" fill="rgba(255,255,255,0.7)"/>
+    <text x="830" y="408">🧠 Session Memory</text>
+  </g>
+
+  <text x="640" y="600" font-size="14" font-family="Georgia, serif" fill="#C4B8D0" text-anchor="middle">
+    Powered by Ollama · Kokoro TTS · React
+  </text>
+</svg>
